@@ -1,0 +1,39 @@
+# Raw / sensitive data — do not commit
+Data/
+*.pickle
+*.pkl
+
+# Output artefacts are committed so results are visible on GitHub.
+# Uncomment to exclude them:
+# Output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# WRDS credentials cache
+.wrds/
+pgpass
+.pgpass
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
