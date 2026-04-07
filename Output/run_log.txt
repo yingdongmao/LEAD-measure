@@ -1,0 +1,70 @@
+C:\Users\ymao0884\OneDrive - The University of Sydney (Staff)\Research\LEAD\LEAD.py:125: DtypeWarning: Columns (24) have mixed types. Specify dtype option on import or set low_memory=False.
+  sp = pd.read_csv(csv_path)
+Connecting to WRDS...
+Loading library list...
+Done
+  Loading CRSP trading calendar...
+  Loading CRSP names / CUSIP history...
+  Loading IBES quarterly EPS announcements...
+  Trading days  : 7,048
+  CRSP names    : 75,359
+  IBES raw rows : 712,039
+  Loading S&P 500 membership from CSV...
+  S&P 500 rows  : 1,233
+
+Matching IBES -> CRSP...
+  Matched: 537,807
+Applying historical S&P 500 filter...
+  After S&P 500 filter: 55,795
+Cleaning timestamps and assigning effective trading dates...
+  After cleaning: 51,874
+
+Constructing LEAD variable...
+
+Sanity checks
+--------------------------------------------------
+  Final sample           : 51,874 announcements
+  LEAD day observations  : 9,441
+  Unique LEAD days       : 309
+
+  LEAD days by calendar quarter:
+q
+1    75
+2    78
+3    78
+4    78
+
+Replicating Table 1...
+
+  Panel A (distribution of daily announcer counts):
+day_type  LEADs  Other days
+Mean       30.6         8.4
+Min         3.0         1.0
+p5         11.0         1.0
+p25        20.0         2.0
+Median     28.0         4.0
+p75        39.0         9.0
+p95        58.0        34.0
+Max        73.0        77.0
+
+  Panel B (weekday breakdown):
+day_type    LEADs  Other days
+weekday                      
+Monday        NaN      2950.0
+Tuesday    2248.0      8028.0
+Wednesday  2975.0      9368.0
+Thursday   4218.0     12624.0
+Friday        NaN      9463.0
+Total      9441.0     42433.0
+  Tables saved to Output/
+
+Replicating Figure 2...
+  Figure 2 saved to Output/
+
+All outputs written to:
+  Output/table1_panelA.csv  (.tex)
+  Output/table1_panelB.csv  (.tex)
+  Output/figure2_replication.pdf  (.png)
+  Output/figure2_data.csv
+  Data/lead_days.pickle
+  Data/lead_announcements_clean.pickle

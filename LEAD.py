@@ -540,7 +540,7 @@ if __name__ == "__main__":
     print(f"  S&P 500 rows  : {len(sp500):,}")
 
     # ── Step 2: matching and filtering ───────────────────────
-    print("\nMatching IBES → CRSP...")
+    print("\nMatching IBES -> CRSP...")
     ann = match_ibes_to_crsp(ibes, names)
     print(f"  Matched: {len(ann):,}")
 
